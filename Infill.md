@@ -4,7 +4,7 @@ Dazu werden die Raumkoordinaten eines Voxels von den mit "Is_" beginnenden Metho
 # Integration
 - 
 # Tests
-Das Dokument Infill_old enthält eine Main Methode für Manuelle Tests sowie eine ältere Lösung des 3DInfills
+Das Dokument [Infill_old](https://github.com/Aitur/Bahnplanung-3D-Drucken-mit-Industrierobotern/wiki/Infill_old) enthält eine Main Methode für Manuelle Tests sowie eine ältere Lösung des 3DInfills
 # Methoden
 ## Getter & Setter
 ### BaseCell
