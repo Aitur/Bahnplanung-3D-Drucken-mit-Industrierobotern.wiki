@@ -1,1 +1,0 @@
-Eine veraltete Version der Infill Berechnung zu Präsentations Zwecken.
